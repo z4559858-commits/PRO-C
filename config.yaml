@@ -1,0 +1,24 @@
+package: com.activision.callofduty.shooter
+script: codm_cheat.js
+engine: Unity IL2CPP
+native_lib: libil2cpp.so
+
+features:
+  aimbot:
+    enabled: true
+    fov: 180
+    smooth: 0.35
+    head_only: true
+  wallhack:
+    enabled: true
+  shoot_through_walls:
+    enabled: true
+  speed:
+    enabled: true
+    multiplier: 2.5
+
+offsets:
+  get_speed:  0x2345678
+  raycast:    0x2F1E8A0
+  is_visible: 0x3B4C5D6
+  look_at:    0x4C5D6E7
